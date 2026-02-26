@@ -1,0 +1,57 @@
+:root {
+    --granate: #800000; --crema: #F5F5DC; --dorado: #D4AF37;
+    --oscuro: #1a1a1a; --blanco: #ffffff; --gris: #f4f7f6;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; color: var(--oscuro); }
+.bg-crema { background-color: var(--crema); }
+
+/* Navbar */
+.navbar { position: fixed; top: 0; width: 100%; background: var(--granate); padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; z-index: 1000; border-bottom: 2px solid var(--dorado); }
+.nav-logo { color: var(--crema); font-size: 1.5rem; font-weight: 800; }
+.nav-logo span { color: var(--dorado); }
+.nav-links { list-style: none; display: flex; }
+.nav-links li { margin-left: 20px; }
+.nav-links a { color: var(--crema); text-decoration: none; font-weight: 700; font-size: 0.8rem; text-transform: uppercase; }
+.nav-highlight { color: var(--dorado) !important; border: 1px solid var(--dorado); padding: 5px 10px; border-radius: 5px; }
+.nav-back { color: var(--crema); text-decoration: none; font-weight: bold; }
+
+/* Hero */
+.hero { height: 100vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; display: flex; justify-content: center; align-items: center; text-align: center; color: var(--crema); }
+.u-badge { background: var(--crema); color: var(--granate); padding: 5px 15px; border-radius: 5px; font-weight: 800; margin-bottom: 15px; }
+.hero h1 { font-size: 4rem; line-height: 1; margin-bottom: 10px; }
+.highlight { color: var(--dorado); }
+.uptime-counter { font-family: 'Roboto Mono', monospace; font-size: 1.1rem; color: var(--dorado); margin: 25px 0; }
+
+/* Sections */
+.section { padding: 80px 10%; }
+.section-header { border-left: 5px solid var(--granate); padding-left: 15px; margin-bottom: 40px; }
+.step-num { color: var(--dorado); font-weight: 800; }
+.bg-light { background: var(--gris); }
+
+/* KPIs & Progress */
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 40px; }
+.kpi-card { background: white; padding: 25px; border-radius: 12px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.kpi-card i { font-size: 1.8rem; color: var(--granate); margin-bottom: 10px; }
+.kpi-val { font-size: 1.6rem; font-weight: 800; color: var(--granate); display: block; }
+.progress-bar { width: 100%; height: 6px; background: #eee; border-radius: 5px; margin-top: 10px; overflow: hidden; }
+.progress { height: 100%; background: var(--granate); }
+
+/* Charts */
+.charts-grid { display: grid; grid-template-columns: 2fr 1.2fr; gap: 20px; }
+@media (max-width: 768px) { .charts-grid { grid-template-columns: 1fr; } }
+.chart-box { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.chart-box h3 { font-size: 0.8rem; text-align: center; margin-bottom: 15px; color: var(--granate); }
+
+/* Galería & Mensajes */
+.galeria-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.foto-card { background: white; padding: 15px; border: 2px solid var(--dorado); border-radius: 10px; transition: 0.3s; }
+.foto-card:hover { transform: scale(1.02); }
+.foto-frame { height: 200px; overflow: hidden; border-radius: 5px; margin-bottom: 10px; }
+.foto-frame img { width: 100%; height: 100%; object-fit: cover; }
+.mensajes-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.mensaje-card { background: white; padding: 25px; border-left: 6px solid var(--granate); border-radius: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+
+/* Button */
+#btn-celebrate { background: var(--granate); color: var(--crema); border: 2px solid var(--dorado); padding: 20px; width: 100%; border-radius: 50px; font-weight: 800; cursor: pointer; transition: 0.3s; margin-top: 20px; }
+#btn-celebrate:hover { background: var(--oscuro); }

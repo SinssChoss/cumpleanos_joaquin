@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muro de la Garra | Joaquín Salazar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-crema">
+    <nav class="navbar">
+        <div class="nav-logo">JS<span>26</span></div>
+        <a href="index.html" class="nav-back"><i class="fas fa-arrow-left"></i> Volver al Dashboard</a>
+    </nav>
+
+    <section class="section">
+        <div class="section-header">
+            <span class="step-num">MEM</span>
+            <h2>Álbum de Optimización Familiar</h2>
+            <p>Registro de los hitos más importantes de la temporada.</p>
+        </div>
+        
+        <div class="galeria-grid">
+            <div class="foto-card">
+                <div class="foto-frame"><img src="img/fam.jpg" alt="Foto 1"></div>
+                <div class="foto-info"><span class="fecha"></span><p>Festejando con la familia.</p></div>
+            </div>
+            <div class="foto-card">
+                <div class="foto-frame"><img src="img/joaquin_margarita.jpeg" alt="Foto 2"></div>
+                <div class="foto-info"><span class="fecha"></span><p>Cumpliendo metas profesionales.</p></div>
+            </div>
+            <div class="foto-card">
+                <div class="foto-frame"><img src="img/YDALEU.jpg" alt="Foto 3"></div>
+                <div class="foto-info"><span class="fecha"></span><p>Versión 26.0 - ¡Y Dale U!</p></div>
+            </div>
+        </div>
+        <br>
+        <div class="section-header">
+            <span class="step-num">MSG</span>
+            <h2>Mensajes de la Tribuna</h2>
+        </div>
+        <div class="mensajes-container">
+            <div class="mensaje-card">
+                <i class="fas fa-quote-left"></i>
+                <p>¡Feliz cumple, Joaquín! Eres un orgullo para la familia y un ingeniero de primera.</p>
+                <span>- Tu familia</span>
+            </div>
+            <div class="mensaje-card">
+                <i class="fas fa-quote-left"></i>
+                <p>26 años de pura garra. ¡A seguir optimizando la vida, primo!</p>
+                <span>- Tu Primo</span>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script>
+        window.onload = () => {
+            confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 }, colors: ['#800000', '#F5F5DC', '#D4AF37'] });
+        };
+    </script>
+</body>
+</html>
